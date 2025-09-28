@@ -10,9 +10,9 @@ namespace DesafioPOO.Models
         public override int Memoria { get; set; }
         // TODO: Sobrescrever o método "InstalarAplicativo"
 
-        public override void InstalarAplicativo(string nomeApp)
+        public override void InstalarAplicativo(string nomeAplicativo)
         {
-            Console.WriteLine("Baixando aplicativo Facebook...");
+            Console.WriteLine($"Baixando {nomeAplicativo}");
         }
     }
 }

@@ -9,9 +9,9 @@ namespace DesafioPOO.Models
         public override string Modelo { get; set; }
         public override string Imei { get; set; }
         // TODO: Sobrescrever o método "InstalarAplicativo"
-        public override void InstalarAplicativo(string TikTok)
+        public override void InstalarAplicativo(string aplicativo)
         {
-            Console.WriteLine("O TikTok foi instalado");
+            Console.WriteLine($"O {aplicativo} foi instalado");
         }
     }
 }
